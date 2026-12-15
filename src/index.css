@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #F6F6F4;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EEEEEC;
+  --bg-hover: #E4E4E1;
+  --bg-hero-end: #ECECE8;
+  --border: #DFDFDC;
+  --border-strong: #C8C8C4;
+  --text-primary: #111214;
+  --text-secondary: #4B4E54;
+  --text-muted: #71757D;
+  --accent: #18181B;
+  --accent-hover: #27272A;
+  --accent-text: #FFFFFF;
+  --accent-soft: rgba(24, 24, 27, 0.08);
+  --accent-ink: #18181B;
+  --bar-default: #71717A;
+  --bar-comparing: #D97706;
+  --bar-swapping: #DC2626;
+  --bar-pivot: #7C3AED;
+  --bar-sorted: #059669;
+  --bar-comparing-ring: rgba(217, 119, 6, 0.35);
+  --bar-swapping-ring: rgba(220, 38, 38, 0.35);
+  --bar-pivot-ring: rgba(124, 58, 237, 0.35);
+  --stable-bg: rgba(5, 150, 105, 0.12);
+  --stable-text: #047857;
+  --stable-border: rgba(5, 150, 105, 0.35);
+  --unstable-bg: rgba(217, 119, 6, 0.12);
+  --unstable-text: #B45309;
+  --unstable-border: rgba(217, 119, 6, 0.35);
+}
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Space Grotesk", "Plus Jakarta Sans", ui-sans-serif, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
